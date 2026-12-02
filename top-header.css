@@ -65,7 +65,7 @@
   .side h1 { font-size: 26px; }
   .role { margin-top: 4px; font-size: 13.5px; }
   .place { margin-top: 3px; }
-  .side .links { flex-direction: row; align-self: start; gap: 18px; }
+  .side .links { flex-direction: row; flex-wrap: wrap; align-self: start; gap: 6px clamp(10px, 4.5vw, 18px); }
   .side nav { justify-content: space-between; gap: 6px; margin: 0 -16px; padding: 0 16px; }
   .side nav a { padding: 10px 0 8px; font-size: clamp(11px, 3.3vw, 12.5px); }
 }

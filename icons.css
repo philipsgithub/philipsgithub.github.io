@@ -7,3 +7,8 @@
 @media (min-width: 861px) {
   .side .links { flex-direction: column; align-items: flex-start; gap: 7px; }
 }
+
+/* Phones show the four links in one row, so "Google Scholar" shortens to "Scholar". */
+@media (max-width: 619px) {
+  .link-long { display: none; }
+}
