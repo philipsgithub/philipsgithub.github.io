@@ -88,9 +88,9 @@ def page(pubs, i):
   <meta name="description" content="{esc(desc)}">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="{url}">
-  <link rel="icon" href="../../assets/favicon-white-32.png?v=3" sizes="32x32" type="image/png" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="../../assets/favicon-black-32.png?v=3" sizes="32x32" type="image/png" media="(prefers-color-scheme: light)">
-  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png?v=4" sizes="180x180">
+  <link rel="icon" href="../../assets/favicon-white-32.png?v=4" sizes="32x32" type="image/png" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../../assets/favicon-black-32.png?v=4" sizes="32x32" type="image/png" media="(prefers-color-scheme: light)">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png?v=5" sizes="180x180">
   <meta property="og:type" content="article">
   <meta property="og:title" content="{esc(pub["title"])}">
   <meta property="og:description" content="{esc(desc)}">
