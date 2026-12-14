@@ -157,3 +157,6 @@ code { font: 500 .95em var(--mono); }
   .intro h2 { font-size: 36px; }
   .paper h3 { font-size: 21.5px; }
 }
+
+/* An odd number of project cards: the last one spans both columns instead of leaving a gap. */
+.grid > article:last-child:nth-child(odd) { grid-column: 1 / -1; }
